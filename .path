@@ -1,2 +1,17 @@
-export PATH="/usr/local/bin:$PATH"
-export PATH="/usr/local/sbin:$PATH"
+#!/bin/bash
+# Apple Silicon Homebrew is set up in .zprofile/.zshrc (brew shellenv); Go, Ruby and pnpm paths live in .zshrc.
+
+export PATH="$HOME/bin:$PATH"
+
+# Python
+export PYTHONPATH=$(brew --prefix)/lib/python3/site-packages
+
+# Android
+export ANDROID_HOME=$HOME/Library/Android/sdk
+export PATH=$PATH:$ANDROID_HOME/emulator
+export PATH=$PATH:$ANDROID_HOME/tools
+export PATH=$PATH:$ANDROID_HOME/tools/bin
+export PATH=$PATH:$ANDROID_HOME/platform-tools
+
+# Kiro CLI
+export PATH="$HOME/.local/bin:$PATH"

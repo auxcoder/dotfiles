@@ -12,3 +12,12 @@ Thumbs.db
 # Files that might appear on external disks
 .Spotlight-V100
 .Trashes
+
+# Local-only
+.dotfiles-backup/
+*.bak
+
+# Hammerspoon 2: third-party spoons
+configs/xdg/Hammerspoon2/Spoons/
+configs/xdg/Hammerspoon2/node_modules/
+configs/xdg/Hammerspoon2/bundle.js

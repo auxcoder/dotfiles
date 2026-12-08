@@ -47,9 +47,10 @@ brew install wget --with-iri
 
 # Install more recent versions of some OS X tools.
 brew install vim --override-system-vi
-brew install homebrew/dupes/grep
-brew install homebrew/dupes/openssh
-brew install homebrew/dupes/screen
+brew install neovim
+brew install grep
+brew install openssh
+# brew install screen # classic terminal multiplexer
 
 # Install font tools.
 brew tap bramstein/webfonttools
@@ -116,13 +117,20 @@ brew install gnu-sed
 brew install fish
 brew install lazygit
 brew install docker
-# Install scripts tools
+# brew install dive # exploring a docker image, layer contents
+# brew install ctop # top-like interface for container metrics
+# brew install lazydocker # terminal UI for both docker and docker-compose
+# databases
 brew install node
 brew install sqlite
 # brew install redis
 brew install postgresql
-brew install TomAnthony/brews/itermocil
-brew install caskroom/cask/brew-cask
+# Install scripts tools
+brew install bat # bat is an enhanced version of the cat command
+# npm install --global hunkdiff # for old machines
+brew install hunk # a review-first terminal diff viewer
+# brew install TomAnthony/brews/itermocil # static config for Iterm2
+# brew install caskroom/cask/brew-cask
 
 # Install desktop apps
 brew cask install google-chrome sublime-text transmit sourcetree sequel-pro dropbox firefox spotify

@@ -4,17 +4,52 @@ alias cddp="cd ~/Dropbox/projects"
 alias cdh="cd ~/"
 alias cds="cd ~/Sites"
 alias cdw="cd ~/WSO"
-alias cdwo="cd ~/WSO/oca-client/"
-alias cdoca="cd ~/WSO/oca-client/"
+alias cdwc="cd ~/WSO/oca-client/"
+alias cdwa="cd ~/WSO/oca-api/"
+alias cdwf="cd ~/WSO/rails-falcon/"
 alias cdpt="cd ~/Dropbox/papers-tech"
 alias cdpd="cd ~/Dropbox/papers-dyi"
 alias cdpu="cd ~/Dropbox/papers-usa"
 alias srcb="source ~/.bash_profile"
 alias srcz="source ~/.zshrc"
 
-#ruby
+# pnpm aliases
+alias pn='pnpm'
+alias pnx='pnpx'
+# add
+alias pna='pnpm add'
+alias pnad='pnpm add --save-dev'
+alias pnao='pnpm add --save-optional'
+alias pnap='pnpm add --save-peer'
+alias pnag='pnpm add --global'
+# install
+alias pni='pnpm install'
+# update
+alias pnup='pnpm update'
+alias pnupg='pnpm update --global'
+# remove
+alias pnrm='pnpm remove'
+alias pnrmg='pnpm remove --global'
+# link
+alias pnln='pnpm link'
+alias pnlng='pnpm link --global'
+# list
+alias pnls='pnpm list'
+alias pnlsg='pnpm list --global'
+# others
+alias pnw='pnpm why'
+alias pnr='pnpm run'
+alias pns='pnpm start'
+alias pnd='pnpm dev'
+alias pnb='pnpm build'
+alias pnt='pnpm test'
+alias pne='pnpm exec'
+alias pnpx='pnpm dlx'
+alias pnvm='pnpm env use --global'
+alias pnf='pnpm --recursive --filter'lias px="pnpx"
+
+#ruby aliases & octopress aliases
 alias bx="bundle exec"
-#octopress aliases
 alias bxr="bundle exec rake"
 alias bxrg="bundle exec rake generate"
 alias bxrp="bundle exec rake preview"
@@ -27,8 +62,8 @@ alias hidefiles='defaults write com.apple.finder AppleShowAllFiles NO; killall F
 #App aliases
 alias sbl='open -a "Sublime Text"'
 
-# Initialize rbenv
-if which rbenv > /dev/null; then eval "$(rbenv init -)"; fi
+# apache restart
+alias apar="sudo apachectl restart"
 
 # Change directory to the current Finder directory
 cdf() {
@@ -46,7 +81,7 @@ alias flushdns="sudo dscacheutil -flushcache"
 # apache aliases
 alias apast="sudo apachectl start"
 alias apaop="sudo apachectl stop"
-alias aparst="sudo apachectl restart"
+alias aparst="sudo apachectl -k restart"
 alias apat="sudo apachectl -t"
 
 # SQL aliases
@@ -72,3 +107,20 @@ alias pqrst="brew services restart postgresql"
 
 # list process runing in port 5000
 alias proc5="sudo lsof -i -P | grep 5000"
+
+alias updatedb="sudo /usr/libexec/locate.updatedb"
+
+# Google Chrome Canary
+alias canary="/Applications/Google\ Chrome\ Canary.app/Contents/MacOS/Google\ Chrome\ Canary --remote-debugging-port=9222 --no-first-run --auto-open-devtools-for-tabs --no-default-browser-check --user-data-dir=$(mktemp -d -t 'chrome-remote_data_dir') &"
+alias chrome="/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --remote-debugging-port=9222 --no-first-run --no-default-browser-check"
+
+# ENV CONST
+export XDEBUG_CONFIG="idekey=VSCODE"
+
+# Create a folder and move into it in one command
+function mkcd() { mkdir -p "$@" && cd "$_"; }
+
+export ANDROID_HOME=$HOME/Library/Android/sdk
+export PATH=$PATH:$ANDROID_HOME/emulator
+export PATH=$PATH:$ANDROID_HOME/platform-tools
+
