@@ -1,0 +1,36 @@
+{
+	"Print to console": {
+		"prefix": "log",
+		"body": [
+			"console.log('log > $1 >', ${1:$CLIPBOARD});",
+		],
+		"description": "console log with prefix"
+	},
+	"Throw Error": {
+		"prefix": "err",
+		"body": [
+			"throw new Error(`$1`)"
+		],
+		"description": "console log with prefix"
+	},
+	"Throw Http Error": {
+		"prefix": "herr",
+		"body": [
+			"throw new HttpErrors"
+		],
+		"description": "console log with prefix"
+	},
+	"TypeGrapgQL Resolver": {
+		"prefix": "tqlr",
+		"body": [
+			"import {Resolver} from \"type-graphql\";",
+			"",
+			"@Resolver()",
+			"export class $1Resolver {",
+			"\t@Mutation()",
+			"\tasync $2Fn() {}",
+			"}"
+		],
+		"description": "TypeGrapgQL Resolver"
+	},
+}
