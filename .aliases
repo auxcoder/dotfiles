@@ -1,3 +1,5 @@
+#!/bin/bash
+
 # Easier navigation: .., ..., ...., ....., ~ and -
 alias ..="cd .."
 alias ...="cd ../.."
@@ -6,11 +8,14 @@ alias .....="cd ../../../.."
 alias ~="cd ~" # `cd` is probably faster to type though
 alias -- -="cd -"
 
+alias cl="clear"
+
 # Shortcuts
-alias d="cd ~/Documents/Dropbox"
+alias dd="cd ~/Dropbox"
 alias dl="cd ~/Downloads"
 alias dt="cd ~/Desktop"
-alias p="cd ~/projects"
+alias ds="cd ~/Sites"
+alias dw="cd ~/WSO"
 alias g="git"
 alias h="history"
 alias j="jobs"
@@ -147,3 +152,10 @@ alias afk="/System/Library/CoreServices/Menu\ Extras/User.menu/Contents/Resource
 
 # Reload the shell (i.e. invoke as a login shell)
 alias reload="exec $SHELL -l"
+
+# neovim
+alias nv="nvim"
+
+#docker
+alias dk='docker'
+alias dkc='docker-compose'
